@@ -1,1 +1,1 @@
-1. JETBRAINS 참고. 파이참.
+1. JETBRAINS 사이트 들어가서 PyCharm 다운로드.
