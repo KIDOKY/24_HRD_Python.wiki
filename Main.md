@@ -1,6 +1,6 @@
 # 혼자 공부하는 파이썬
 ## 01 기본1
-1. JETBRAINS 사이트 들어가서 PyCharm 다운로드.
+1. JETBRAINS 사이트 들어가서 PyCharm 다운로드.(https://www.jetbrains.com/ko-kr/pycharm/download/?section=windows)
 2. O.O.P(object-oriented programming): 데이터가 객체 내에 캡슐화되고 구성 요소 부분이 아닌, 객체 자체가 운용되는 프로그래밍 접근 방식.
 3. Small talk
 4. go 언어, Rust 언어(Rust 언어는 C++ 문법을 사용함.)
