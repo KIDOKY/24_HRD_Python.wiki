@@ -1,1 +1,1 @@
-Welcome to the 24_HRD_Python wiki!
+24년도 HRD Python입니다.
